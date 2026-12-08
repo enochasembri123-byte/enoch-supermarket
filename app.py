@@ -53,10 +53,7 @@ button{background:#0f766e;color:white;border:0;padding:8px 14px;border-radius:8p
 input,select{padding:10px;width:100%;margin:5px 0;border:1px solid #ddd;border-radius:8px}
 table{width:100%} td{padding:6px;border-bottom:1px solid #eee}
 </style></head><body>
-<header><div>🛒 <b>ENOCH SUPERMARKET</b></
-<div style="background:#FFCC00; padding:15px; text-align:center; font-weight:bold; font-size:18px;">
-  Pay with MTN MoMo: 0596329003 - Enoch Asembri Delali<br>
-  <a href="https://wa.me/233596329003" style="color:black;">Click here to WhatsApp to confirm your order 📱</a>
+<header><div>🛒 📱</a>
 </div>div>
 <div>Hi, {{user}} | <a href="/">Shop</a> | <a href="/admin">Admin</a> | <a href="/orders">Orders ({{order_count}})</a> | <a href="/logout">Logout</a></div></header>
 <div class="search"><form method="get" action="/"><input name="q" value="{{q}}" placeholder="🔍 Search Rice, Milk, Oil..."><button>Search</button></form>
@@ -68,7 +65,7 @@ table{width:100%} td{padding:6px;border-bottom:1px solid #eee}
   <h3>💰 PAY WITH MTN MoMo</h3>
   <p>Pay to: <b>0596329003 - Enoch Asembri Delali</b></p>
   <label>Enter Your MoMo Number:</label><br>
-  <input type="tel" placeholder="e.g. 0591234567" style="padding:12px; font-size:18px; width:80%; text-align:center;"><br><br>
+  <input type="tel" placeholder="enter momo number" style="padding:12px; font-size:18px; width:80%; text-align:center;"><br><br>
   <button onclick="alert('Payment request sent! Dial *170# to approve payment to Enoch Asembri Delali')" style="background:green; color:white; padding:15px 30px; font-size:18px; font-weight:bold; border:none; border-radius:8px;">PAY NOW</button>
   <p>After paying, WhatsApp receipt to <b>0596329003</b></p>
 </div>
