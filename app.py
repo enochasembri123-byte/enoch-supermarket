@@ -53,7 +53,11 @@ button{background:#0f766e;color:white;border:0;padding:8px 14px;border-radius:8p
 input,select{padding:10px;width:100%;margin:5px 0;border:1px solid #ddd;border-radius:8px}
 table{width:100%} td{padding:6px;border-bottom:1px solid #eee}
 </style></head><body>
-<header><div>🛒 <b>ENOCH SUPERMARKET</b></div>
+<header><div>🛒 <b>ENOCH SUPERMARKET</b></
+<div style="background:#FFCC00; padding:15px; text-align:center; font-weight:bold; font-size:18px;">
+  Pay with MTN MoMo: 0596329003 - Enoch Asembri Delali<br>
+  <a href="https://wa.me/233596329003" style="color:black;">Click here to WhatsApp to confirm your order 📱</a>
+</div>div>
 <div>Hi, {{user}} | <a href="/">Shop</a> | <a href="/admin">Admin</a> | <a href="/orders">Orders ({{order_count}})</a> | <a href="/logout">Logout</a></div></header>
 <div class="search"><form method="get" action="/"><input name="q" value="{{q}}" placeholder="🔍 Search Rice, Milk, Oil..."><button>Search</button></form>
 <br><small><a href="/?cat=All">All</a> | <a href="/?cat=Food">Food</a> | <a href="/?cat=Dairy">Dairy</a> | <a href="/?cat=Bakery">Bakery</a> | <a href="/?cat=Drinks">Drinks</a> | <a href="/?cat=Household">Household</a></small></div>
