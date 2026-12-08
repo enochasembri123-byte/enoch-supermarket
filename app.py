@@ -37,7 +37,10 @@ HTML = """
 <!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Enoch Supermarket</title>
 <style>
-*{box-sizing:border-box;font-family:Arial} body{margin:0;background:#f1f5f9}
+*{box-sizing:border-box;font-family:Arial} body<div style="background:#FFCC00; padding:15px; text-align:center; font-weight:bold; font-size:18px;">
+  Pay with MTN MoMo: 0596329003 - Enoch Asembri Delali<br>
+  <a href="https://wa.me/233596329003" style="color:black;">Click here to WhatsApp to confirm your order 📱</a>
+</div>{margin:0;background:#f1f5f9}
 header{background:#0f766e;color:white;padding:15px;display:flex;justify-content:space-between;flex-wrap:wrap}
 header a{color:white;text-decoration:none;font-weight:bold;margin-left:10px}
 .search{padding:12px;text-align:center;background:white}
