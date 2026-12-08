@@ -64,7 +64,14 @@ table{width:100%} td{padding:6px;border-bottom:1px solid #eee}
 <div class="grid">{% for p in products %}
 <div class="card"><div class="img">{{p.img}}</div><b>{{p.name}}</b><br><small>{{p.cat}} | ID {{p.id}} | Stock {{p.stock}}</small><br><div class="price">GHS {{p.price}}</div><br>
 <form method="post" action="/add"><input type="hidden" name="id" value="{{p.id}}"><button>Add to Cart +</button></form></div>
-{% endfor %}</div>
+{% endfor %}</div><div style="background:#FFCC00; padding:20px; text-align:center; border:2px solid black; margin:10px;">
+  <h3>💰 PAY WITH MTN MoMo</h3>
+  <p>Pay to: <b>0596329003 - Enoch Asembri Delali</b></p>
+  <label>Enter Your MoMo Number:</label><br>
+  <input type="tel" placeholder="e.g. 0591234567" style="padding:12px; font-size:18px; width:80%; text-align:center;"><br><br>
+  <button onclick="alert('Payment request sent! Dial *170# to approve payment to Enoch Asembri Delali')" style="background:green; color:white; padding:15px 30px; font-size:18px; font-weight:bold; border:none; border-radius:8px;">PAY NOW</button>
+  <p>After paying, WhatsApp receipt to <b>0596329003</b></p>
+</div>
 <div class="cart"><h3>🧾 Cart & Checkout</h3>
 {% if cart_items %}<table>{% for i in cart_items %}<tr><td>{{i.name}} x {{i.qty}}</td><td>GHS {{i.total}}</td><td><a href="/remove/{{i.id}}">Remove</a></td></tr>{% endfor %}</table>
 <p>Subtotal: GHS {{sub}}<br>Discount: GHS {{disc}}<br>Tax (5%): GHS {{tax}}<br><b>TOTAL: GHS {{total}}</b></p>
